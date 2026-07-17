@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=70.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shieldx"
+version = "0.1.0"
+description = "Enterprise-grade defensive Web Application Security Assessment Platform."
+readme = "README.md"
+requires-python = ">=3.11"
+
+authors = [
+    { name = "Lakhveer Singh" }
+]
+
+license = { text = "MIT" }
+
+keywords = [
+    "cybersecurity",
+    "web-security",
+    "osint",
+    "recon",
+    "api-security",
+    "attack-surface",
+    "security-assessment"
+]
+
+dependencies = []
+
+[tool.setuptools]
+include-package-data = true
