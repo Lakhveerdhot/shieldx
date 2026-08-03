@@ -49,3 +49,17 @@ class ValidationError(ShieldXError):
     """Raised when input validation fails."""
 
     pass
+
+class InvalidTargetException(Exception):
+    """Raised when the supplied target is invalid."""
+    pass
+
+
+class InvalidURLException(Exception):
+    """Raised when the URL is invalid."""
+    pass
+
+
+class InvalidIPAddressException(Exception):
+    """Raised when the IP address is invalid."""
+    pass
